@@ -1,0 +1,53 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Ceacliu Notice Timer 1.0.0\n"
+"POT-Creation-Date: 2026-11-15 08:35+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Domain: ceacliu-notice-timer\n"
+
+#: ceacliu-notice-timer.php:65
+msgid "Enter a scheduled message and a valid start and end time. The end must be after the start. To remove a schedule, clear the message and both dates."
+msgstr ""
+
+#: ceacliu-notice-timer.php:117
+msgid "Place [ceacliu_notice_timer] in a Shortcode block, or enable automatic display below."
+msgstr ""
+
+#: ceacliu-notice-timer.php:121
+#, php-format
+msgid "Site time zone: %s"
+msgstr ""
+
+#: ceacliu-notice-timer.php:129
+msgid "Scheduled message"
+msgstr ""
+
+#: ceacliu-notice-timer.php:133
+msgid "Show from"
+msgstr ""
+
+#: ceacliu-notice-timer.php:137
+msgid "Hide at"
+msgstr ""
+
+#: ceacliu-notice-timer.php:141
+msgid "Regular message"
+msgstr ""
+
+#: ceacliu-notice-timer.php:144
+msgid "Shown before and after the scheduled message. Leave blank to hide the banner outside its schedule."
+msgstr ""
+
+#: ceacliu-notice-timer.php:148
+msgid "Automatic display"
+msgstr ""
+
+#: ceacliu-notice-timer.php:149
+msgid "Show at the top of the site on themes that support wp_body_open."
+msgstr ""
+
+#: ceacliu-notice-timer.php:211
+msgid "Settings"
+msgstr ""

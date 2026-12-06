@@ -1,0 +1,14 @@
+.ceacliu-notice-timer__message {
+    background: #fff0d8;
+    border-inline-start: 4px solid #db670d;
+    color: #10294b;
+    margin: 0;
+    overflow-wrap: anywhere;
+    padding: 0.75rem 1rem;
+    text-align: center;
+    white-space: pre-wrap;
+}
+
+.ceacliu-notice-timer__message[hidden] {
+    display: none !important;
+}
